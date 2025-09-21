@@ -90,3 +90,4 @@ graph TD
 5.  **"Naa Effect choodataniki kanipinche pani chestondi, kani adi run ayye mundu oka flicker (మెరుపు) vastondi"**:
     -   **Reason**: `useEffect` browser screen paint chesina *taruvata* asynchronously run avutundi.
     -   **Parishkaram**: `useLayoutEffect` vaadali. Idi browser paint ki *mundu* synchronously run avutundi. Deenini avasaram aithe tappa vaadakudadu, endukante idi rendering ni block cheyochu.
+    -   **Note:** `useLayoutEffect` hook gurinchi manam daani dedicated module lo inka detail ga nerchukundam.
